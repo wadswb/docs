@@ -65,24 +65,25 @@
     <p class="meta">
       App: Wallpaper Atelier<br>
       Bundle ID: com.wallpaper.atelier.app<br>
-      Last updated: December 18, 2026
+      Last updated: December 25, 2026
     </p>
 
     <p>
       Wallpaper Atelier is an iOS app that generates wallpapers entirely on your device.
-      We value your privacy: the app <strong>requires no sign-in, makes no network requests,
-      and does not collect, upload, or share your personal information or photos</strong>.
-      Every feature works offline, even in Airplane Mode.
+      We value your privacy: the app <strong>requires no sign-in and does not collect, upload,
+      or share your personal information or photos</strong>.
+      Core features such as creating, editing, favoriting, and saving wallpapers work offline and are free of charge.
+      To support ongoing free maintenance, the app integrates a third-party advertising SDK (Pangolin / CSJ),
+      which processes certain device and ad-interaction data as described in Section 4.
     </p>
 
-    <h2>1. Information We Do Not Collect</h2>
-    <p>The app does not actively collect any of the following:</p>
+    <h2>1. Information the App Itself Does Not Collect</h2>
+    <p>Apart from the third-party advertising SDK described in Section 4, the app itself does not actively collect:</p>
     <ul>
       <li>Personal identifiers such as name, email, phone number, or address</li>
       <li>Accounts, passwords, or third-party login credentials</li>
       <li>Precise location, contacts, messages, or call history</li>
-      <li>Device identifiers, advertising identifiers (IDFA), or IP addresses</li>
-      <li>Browsing history, search history, or usage analytics</li>
+      <li>Your wallpaper browsing history, search history, or photo content</li>
     </ul>
 
     <h2>2. Photos and the Photo Library</h2>
@@ -111,18 +112,53 @@
     <ul>
       <li>The list of wallpaper IDs you have favorited</li>
       <li>The text content (title, subtitle, body) of your custom wallpapers you have favorited</li>
+      <li>Your privacy preferences (such as whether the first-launch privacy notice has been shown, and whether you opted out of personalized ads)</li>
     </ul>
     <p>
       This data stays on your device and is never uploaded. Uninstalling the app removes it entirely.
     </p>
 
-    <h2>4. Network, Ads, and Third-Party SDKs</h2>
+    <h2>4. Advertising and Third-Party SDKs</h2>
+    <p>
+      To support free maintenance, this app integrates the <strong>Pangolin (CSJ) Advertising SDK</strong>
+      (an advertising platform of Beijing ByteDance Technology Co., Ltd.,
+      <a href="https://www.csjplatform.com/">https://www.csjplatform.com/</a>)
+      to display inline feed ads interspersed within the wallpaper gallery grid, low-frequency full-screen
+      interstitial ads, and optional rewarded video ads that are shown only when you actively tap a "Support Developer"
+      button. Ads are optional and do not affect core
+      features such as creating and saving wallpapers. The app itself has no account system and does not
+      collect personal information from you; however, for ad delivery the advertising SDK collects and
+      processes the following data over the network:
+    </p>
     <ul>
-      <li>The app <strong>contains no network request code</strong>, connects to no server, and has no cloud account system.</li>
-      <li>The app <strong>contains no ad SDK, analytics SDK, crash-reporting SDK, push SDK, or any third-party tracking component</strong>.</li>
-      <li>The app uses no cookies, tracking pixels, or web analytics tools.</li>
-      <li>All built-in wallpaper assets are bundled with the app and require no online loading.</li>
+      <li><strong>Device and identifier information</strong>: advertising identifier (IDFA, only available after
+          you grant iOS "Allow Apps to Request to Track" permission), vendor identifier (IDFV), device model,
+          OS version, screen parameters, language and time zone, network type, carrier information, and IP address.</li>
+      <li><strong>Ad interaction data</strong>: ad requests, impressions, clicks, dismissals, and performance
+          measurement, used for ad delivery, frequency capping, fraud prevention, and revenue settlement.</li>
     </ul>
+    <p>
+      <strong>Purpose and sharing</strong>: Pangolin uses this data for ad delivery, personalized advertising
+      (only when tracking permission is granted), performance measurement, and fraud prevention, and may share
+      it with its affiliates and advertisers. We do not share your photos, entered text, or favorites with the
+      advertising SDK.
+    </p>
+    <p>
+      <strong>Your choices and retention</strong>: On first launch, the app first shows an in-app notice
+      explaining privacy and advertising, then asks for your tracking consent through iOS's
+      App Tracking Transparency (ATT) prompt; you may also choose "Not now, just browse" to skip it.
+      You can change your decision at any time in iOS "Settings → Privacy & Security → Tracking".
+      If you deny tracking, ads will still be shown, but IDFA will not be used for personalized recommendations.
+      In addition, the "About Content" card in the app offers an "Opt Out of Personalized Ads" toggle:
+      when enabled, the app calls Pangolin's interface to disable personalized recommendations, so you will
+      see the same number of ads with reduced relevance. Data retention is governed by Pangolin's privacy
+      policy and does not exceed what is necessary for the purposes above. For details, see
+      <a href="https://www.csjplatform.com/privacy">https://www.csjplatform.com/privacy</a>.
+    </p>
+    <p>
+      All built-in wallpaper assets are bundled with the app and require no online loading.
+      The app uses no cookies or web analytics tools.
+    </p>
 
     <h2>5. Children's Privacy</h2>
     <p>
@@ -133,8 +169,9 @@
 
     <h2>6. Data Security</h2>
     <p>
-      Because the app does not connect to the internet, your photos, text, and generated results
-      exist only on your device. Images saved to the photo library are managed by iOS and protected
+      Your photos, text, and generated results are processed only on your device and are never
+      uploaded to our servers; only the advertising SDK described in Section 4 makes network requests
+      for ad delivery. Images saved to the photo library are managed by iOS and protected
       by your device's passcode and iCloud Photos settings.
     </p>
 
